@@ -1,5 +1,7 @@
 # Shopping Cart — Cucumber BDD (Part A)
 
+**Repository:** https://github.com/heyMateen/ast-cart-bdd
+
 A small Behaviour-Driven-Development exercise. The system under test is a plain Java
 `shop.Cart` class (no Spring, no database, no browser). The behaviour is described in
 Gherkin and wired to the Java code with Cucumber 7 running on the JUnit 5 platform.
