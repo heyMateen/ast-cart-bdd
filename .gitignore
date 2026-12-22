@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS noise
+Thumbs.db
+.DS_Store
+
+# Note: the HTML/JSON report is intentionally committed under reports/,
+# so target/ being ignored does not drop it from the repo.
